@@ -1,14 +1,22 @@
-# Hi there, I'm Khawla 👋
+# Khawla Belgacem
 
-I'm an **AI Research Engineer** working on intelligent systems for **Arabic historical manuscript recognition**, document understanding, and multimodal AI.
+### AI Research Engineer · Applied AI · Vision-Language Models
 
-🎓 **State Engineer** and **Master's graduate in Data Science & Artificial Intelligence** from ESTIN.
+**Building intelligent AI systems for Arabic historical manuscript recognition, document understanding, and multimodal applications.**
 
-🤖 My research interests include **Vision-Language Models (VLMs), OCR/HTR, Multi-Agent Systems, RAG, and Multimodal AI**.
+[Portfolio](YOUR_PORTFOLIO_URL) · [GitHub](https://github.com/khawlabel) · [LinkedIn](https://www.linkedin.com/in/khawla-belgacem-8aa47b363/) · [ORCID](https://orcid.org/0009-0003-8813-2461) · [Email](mailto:kbelgasem@cersit.dz)
 
-🚀 Currently developing **AraManuscript-VL**, a vision-language-based approach combining specialized OCR models and multi-agent orchestration for Arabic historical manuscript recognition.
+---
 
-💬 Feel free to connect or discuss **VLM fine-tuning, Arabic manuscript recognition, dataset development, RAG, and AI agent orchestration**.
+## 👩‍💻 About Me
+
+I'm an **AI Research Engineer** and **State Engineer**, holding a Master's degree in Data Science and Artificial Intelligence from ESTIN.
+
+My work focuses on developing intelligent systems using **Vision-Language Models (VLMs), OCR/HTR, Multi-Agent Systems, Retrieval-Augmented Generation (RAG), and Multimodal AI**.
+
+🚀 Currently developing **AraManuscript-VL** and multi-agent approaches for Arabic historical manuscript recognition.
+
+💬 Open to discussions and collaborations on VLM fine-tuning, Arabic manuscript recognition, dataset development, RAG, and AI agent orchestration.
 
 ---
 
