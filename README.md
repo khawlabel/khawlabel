@@ -1,57 +1,66 @@
 # Hi there, I'm Khawla 👋
 
-I'm an **AI Research Engineer** building intelligent systems for **Arabic historical manuscripts**, document understanding and LLM applications.
+I'm an **AI Research Engineer** working on intelligent systems for **Arabic historical manuscript recognition**, document understanding, and multimodal AI.
 
-🎓 **State Engineer** and **Master's** degrees in **Data Science & AI** from ESTIN.
+🎓 **State Engineer** and **Master's graduate in Data Science & Artificial Intelligence** from ESTIN.
 
-🤖 Interested in **Vision-Language Models, OCR/HTR, AI Agents, RAG and Multimodal AI**.
+🤖 My research interests include **Vision-Language Models (VLMs), OCR/HTR, Multi-Agent Systems, RAG, and Multimodal AI**.
 
-🚀 Currently building a **multi-agent OCR system** for Arabic manuscripts.
+🚀 Currently developing **AraManuscript-VL**, a vision-language-based approach combining specialized OCR models and multi-agent orchestration for Arabic historical manuscript recognition.
 
-💬 Ask me about **VLM fine-tuning, manuscript datasets, RAG or agent orchestration**.
+💬 Feel free to connect or discuss **VLM fine-tuning, Arabic manuscript recognition, dataset development, RAG, and AI agent orchestration**.
 
 ---
 
-## 🚀 All Projects
+---
 
-### 🧩 Multi-Agent OCR for Kalima · *In Progress*
-Full-page models can miss marginalia and small text regions in complex manuscript layouts. This system coordinates agents and tools to address that.
+## 🚀 Projects & Research
 
-**Technologies:** CrewAI, Vision-Language Models, Agent Orchestration, Tool Calling
+### 🧩 Multi-Agent OCR for Arabic Historical Manuscripts · *In Progress*
+
+Developing a multi-agent OCR system that coordinates specialized recognition models and tools to improve transcription of complex Arabic historical manuscripts, including marginalia and localized text regions.
+
+**Technologies:** CrewAI · Vision-Language Models · Multi-Agent Systems · Tool Calling · MCP · Agent Orchestration
 
 ### 📜 AraManuscript-VL · *Completed*
-A fine-tuned model for recognizing historical Arabic manuscripts across diverse handwriting styles, orthographic conventions and document quality.
 
-**Technologies:** Qwen2.5-VL-3B-Instruct, LoRA via PEFT (r=128, α=256), Hugging Face Transformers, Seq2SeqTrainer
+A fine-tuned Vision-Language Model for Arabic historical manuscript recognition, designed to handle diverse handwriting styles, historical orthography, and challenging document conditions.
 
-🔗 [Hugging Face](https://huggingface.co/Belgacem123)
+**Technologies:** Qwen2.5-VL-3B-Instruct · LoRA · PEFT · Hugging Face Transformers · Seq2SeqTrainer
 
-### 🔤 Word-Level Manuscript Dataset · *Completed*
-Localized word images with transcriptions, built from around 10 collections including Muharaf, Kalima, Rasam and Baybars.
+🔗 [Hugging Face Model](https://huggingface.co/dsaru-cerist/AraManuscript-VL)
 
-**Technologies:** YOLO line and word detection, CVAT
+### 🔤 Word-Level Arabic Manuscript Dataset · *Completed*
 
-### 📄 Paragraph-Level Manuscript Dataset · *Completed*
-Paragraph examples that bridge line-level and full-page recognition.
+A curated dataset of localized Arabic manuscript word images paired with transcriptions, collected from approximately ten manuscript collections.
 
-**Sources and tools:** Rasm, Muharaf, Madinah, YOLO line detection
+**Technologies:** YOLO · Word Detection · Line Detection · CVAT · Dataset Annotation
 
-### 📰 Multimodal Summarization Platform · *Completed*
-Multilingual summarization of news from articles, websites, TV and radio, without task-specific fine-tuning.
+### 📄 Paragraph-Level Arabic Manuscript Dataset · *Completed*
 
-**Technologies:** Llama via Ollama, Few-Shot Prompting, Example-Guided Rewriting
+A paragraph-level dataset developed to support Arabic manuscript recognition, complementing line-level and full-page transcription approaches.
 
-🔗 [Repository](https://github.com/khawlabel/pfe_summarization) · [Publication](https://doi.org/10.1109/AICCSA66935.2025.11315376)
+**Sources & Tools:** Rasm · Muharaf · Madinah · YOLO · Document Layout Analysis
+
+### 📰 Multimodal News Summarization Platform · *Completed*
+
+A multilingual summarization platform processing news content from articles, websites, television, and radio using LLMs without task-specific fine-tuning.
+
+**Technologies:** Llama · Ollama · Few-Shot Prompting · Example-Guided Rewriting · Multimodal Processing
+
+🔗 [GitHub Repository](https://github.com/khawlabel/pfe_summarization) · [Research Publication](https://doi.org/10.1109/AICCSA66935.2025.11315376)
 
 ### 💬 IT Support RAG Chatbot · *Completed*
-A chatbot that helps users find products, prices and references in large IT catalogues.
 
-**Technologies:** LLMs, LangChain, RAG, Prompt Engineering, Thinking Mode
+A retrieval-augmented chatbot designed to help users search IT product catalogues and retrieve relevant product information, prices, and references.
+
+**Technologies:** LLMs · LangChain · RAG · Vector Search · Prompt Engineering
 
 ### 🔎 IT Product Finder · *Prototype*
-A proof of concept showing that RAG can match products to requirements automatically.
 
-**Technologies:** RAG, Text Embeddings, Semantic Similarity Search
+A proof of concept exploring semantic search and retrieval-augmented generation to match user requirements with relevant IT products.
+
+**Technologies:** RAG · Text Embeddings · Semantic Similarity Search · Streamlit
 
 ---
 
