@@ -64,14 +64,39 @@ A proof of concept exploring semantic search and retrieval-augmented generation 
 
 ## 🛠️ Technologies & Tools
 
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
-![PyTorch](https://img.shields.io/badge/-PyTorch-black?style=flat-square&logo=pytorch)
-![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-black?style=flat-square&logo=huggingface)
-![OpenCV](https://img.shields.io/badge/-OpenCV-black?style=flat-square&logo=opencv)
-![LangChain](https://img.shields.io/badge/-LangChain-black?style=flat-square&logo=langchain)
-![CrewAI](https://img.shields.io/badge/-CrewAI-black?style=flat-square)
-![FastAPI](https://img.shields.io/badge/-FastAPI-black?style=flat-square&logo=fastapi)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
+**Programming & Deep Learning**
+
+![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python)
+![PyTorch](https://img.shields.io/badge/PyTorch-black?style=flat-square&logo=pytorch)
+![OpenCV](https://img.shields.io/badge/OpenCV-black?style=flat-square&logo=opencv)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-black?style=flat-square&logo=huggingface)
+![Transformers](https://img.shields.io/badge/Transformers-black?style=flat-square&logo=huggingface)
+![PEFT](https://img.shields.io/badge/PEFT-black?style=flat-square)
+![bitsandbytes](https://img.shields.io/badge/bitsandbytes-black?style=flat-square)
+
+**Computer Vision, OCR & Document Intelligence**
+
+![YOLO](https://img.shields.io/badge/YOLO-black?style=flat-square)
+![CVAT](https://img.shields.io/badge/CVAT-black?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR%20%2F%20HTR-black?style=flat-square)
+![Qwen](https://img.shields.io/badge/Qwen-black?style=flat-square)
+
+**LLMs, RAG & AI Agents**
+
+![LangChain](https://img.shields.io/badge/LangChain-black?style=flat-square&logo=langchain)
+![LangGraph](https://img.shields.io/badge/LangGraph-black?style=flat-square)
+![CrewAI](https://img.shields.io/badge/CrewAI-black?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama)
+![MCP](https://img.shields.io/badge/MCP-black?style=flat-square)
+![Langfuse](https://img.shields.io/badge/Langfuse-black?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-black?style=flat-square)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-black?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)
+![Linux](https://img.shields.io/badge/Linux-black?style=flat-square&logo=linux)
+![Jupyter](https://img.shields.io/badge/Jupyter-black?style=flat-square&logo=jupyter)
 
 ---
 
