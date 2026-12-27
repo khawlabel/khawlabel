@@ -6,10 +6,15 @@
 
 **Building intelligent AI systems for Arabic historical manuscript recognition, document understanding, and multimodal applications.**
 
-[Portfolio](YOUR_PORTFOLIO_URL) · [GitHub](https://github.com/khawlabel) · [LinkedIn](https://www.linkedin.com/in/khawla-belgacem-8aa47b363/) · [ORCID](https://orcid.org/0009-0003-8813-2461) · [Email](mailto:kbelgasem@cerist.dz)
+🌐 [Portfolio](YOUR_PORTFOLIO_URL) ·
+💻 [GitHub](https://github.com/khawlabel) ·
+🤗 [Hugging Face](https://huggingface.co/dsaru-cerist) ·
+💼 [LinkedIn](https://www.linkedin.com/in/khawla-belgacem-8aa47b363/) ·
+🆔 [ORCID](https://orcid.org/0009-0003-8813-2461) ·
+📧 [Email](mailto:kbelgasem@cerist.dz)
 
 </div>
----
+
 
 ## 👩‍💻 About Me
 
