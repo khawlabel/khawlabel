@@ -6,7 +6,7 @@
 
 **Building intelligent AI systems for Arabic historical manuscript recognition, document understanding, and multimodal applications.**
 
-🌐 [Portfolio](YOUR_PORTFOLIO_URL) ·
+🌐 [Portfolio](https://khawla-belgacem-portfolio.vercel.app/) ·
 💻 [GitHub](https://github.com/khawlabel) ·
 💼 [LinkedIn](https://www.linkedin.com/in/khawla-belgacem-8aa47b363/) ·
 🆔 [ORCID](https://orcid.org/0009-0003-8813-2461) ·
