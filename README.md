@@ -12,8 +12,6 @@ I'm an **AI Research Engineer** working on intelligent systems for **Arabic hist
 
 ---
 
----
-
 ## 🚀 Projects & Research
 
 ### 🧩 Multi-Agent OCR for Arabic Historical Manuscripts · *In Progress*
