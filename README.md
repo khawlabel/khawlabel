@@ -1,81 +1,115 @@
-# Hi there, I'm Khawla 👋
+<div align="center">
 
-I'm an **AI Research Engineer** building intelligent systems for **Arabic historical manuscripts**, document understanding and LLM applications.
+# Khawla Belgacem
 
-🎓 **State Engineer** and **Master's** degrees in **Data Science & AI** from ESTIN.
+### AI Research Engineer · Applied AI · Vision-Language Models
 
-🤖 Interested in **Vision-Language Models, OCR/HTR, AI Agents, RAG and Multimodal AI**.
+**Building intelligent AI systems for Arabic historical manuscript recognition, document understanding, and multimodal applications.**
 
-🚀 Currently building a **multi-agent OCR system** for Arabic manuscripts.
+🌐 [Portfolio](YOUR_PORTFOLIO_URL) ·
+💻 [GitHub](https://github.com/khawlabel) ·
+💼 [LinkedIn](https://www.linkedin.com/in/khawla-belgacem-8aa47b363/) ·
+🆔 [ORCID](https://orcid.org/0009-0003-8813-2461) ·
 
-💬 Ask me about **VLM fine-tuning, manuscript datasets, RAG or agent orchestration**.
+</div>
 
 ---
 
-## 🚀 All Projects
+## 👩‍💻 About Me
 
-### 🧩 Multi-Agent OCR for Kalima · *In Progress*
-Full-page models can miss marginalia and small text regions in complex manuscript layouts. This system coordinates agents and tools to address that.
+I'm an **AI Research Engineer** and **State Engineer**, holding a Master's degree in Data Science and Artificial Intelligence from ESTIN.
 
-**Technologies:** CrewAI, Vision-Language Models, Agent Orchestration, Tool Calling
+My work focuses on developing intelligent systems using **Vision-Language Models (VLMs), OCR/HTR, Multi-Agent Systems, Retrieval-Augmented Generation (RAG), and Multimodal AI**.
+
+🚀 Currently developing **AraManuscript-VL** and multi-agent approaches for Arabic historical manuscript recognition.
+
+💬 Open to discussions and collaborations on VLM fine-tuning, Arabic manuscript recognition, dataset development, RAG, and AI agent orchestration.
+
+---
+
+## 🚀 Projects & Research
+
+### 🧩 Multi-Agent OCR for Arabic Historical Manuscripts · *In Progress*
+
+Developing a multi-agent OCR system that coordinates specialized recognition models and tools to improve transcription of complex Arabic historical manuscripts, including marginalia and localized text regions.
+
+**Technologies:** CrewAI · Vision-Language Models · Multi-Agent Systems · Tool Calling · MCP · Agent Orchestration
 
 ### 📜 AraManuscript-VL · *Completed*
-A fine-tuned model for recognizing historical Arabic manuscripts across diverse handwriting styles, orthographic conventions and document quality.
 
-**Technologies:** Qwen2.5-VL-3B-Instruct, LoRA via PEFT (r=128, α=256), Hugging Face Transformers, Seq2SeqTrainer
+A fine-tuned Vision-Language Model for Arabic historical manuscript recognition, designed to handle diverse handwriting styles, historical orthography, and challenging document conditions.
 
-🔗 [Hugging Face](https://huggingface.co/Belgacem123)
+**Technologies:** Qwen2.5-VL-3B-Instruct · LoRA · PEFT · Hugging Face Transformers · Seq2SeqTrainer
 
-### 🔤 Word-Level Manuscript Dataset · *Completed*
-Localized word images with transcriptions, built from around 10 collections including Muharaf, Kalima, Rasam and Baybars.
+🔗 [Hugging Face Model](https://huggingface.co/dsaru-cerist/AraManuscript-VL)
 
-**Technologies:** YOLO line and word detection, CVAT
+### 🔤 Word-Level Arabic Manuscript Dataset · *Completed*
 
-### 📄 Paragraph-Level Manuscript Dataset · *Completed*
-Paragraph examples that bridge line-level and full-page recognition.
+A curated dataset of localized Arabic manuscript word images paired with transcriptions, collected from approximately ten manuscript collections.
 
-**Sources and tools:** Rasm, Muharaf, Madinah, YOLO line detection
+**Technologies:** YOLO · Word Detection · Line Detection · CVAT · Dataset Annotation
 
-### 📰 Multimodal Summarization Platform · *Completed*
-Multilingual summarization of news from articles, websites, TV and radio, without task-specific fine-tuning.
+### 📄 Paragraph-Level Arabic Manuscript Dataset · *Completed*
 
-**Technologies:** Llama via Ollama, Few-Shot Prompting, Example-Guided Rewriting
+A paragraph-level dataset developed to support Arabic manuscript recognition, complementing line-level and full-page transcription approaches.
 
-🔗 [Repository](https://github.com/khawlabel/pfe_summarization) · [Publication](https://doi.org/10.1109/AICCSA66935.2025.11315376)
+**Sources & Tools:** Rasm · Muharaf · Madinah · YOLO · Document Layout Analysis
+
+### 📰 Multimodal News Summarization Platform · *Completed*
+
+A multilingual summarization platform processing news content from articles, websites, television, and radio using LLMs without task-specific fine-tuning.
+
+**Technologies:** Llama · Ollama · Few-Shot Prompting · Example-Guided Rewriting · Multimodal Processing
+
+🔗 [GitHub Repository](https://github.com/khawlabel/pfe_summarization) · [Research Publication](https://doi.org/10.1109/AICCSA66935.2025.11315376)
 
 ### 💬 IT Support RAG Chatbot · *Completed*
-A chatbot that helps users find products, prices and references in large IT catalogues.
 
-**Technologies:** LLMs, LangChain, RAG, Prompt Engineering, Thinking Mode
+A retrieval-augmented chatbot designed to help users search IT product catalogues and retrieve relevant product information, prices, and references.
+
+**Technologies:** LLMs · LangChain · RAG · Vector Search · Prompt Engineering
 
 ### 🔎 IT Product Finder · *Prototype*
-A proof of concept showing that RAG can match products to requirements automatically.
 
-**Technologies:** RAG, Text Embeddings, Semantic Similarity Search
+A proof of concept exploring semantic search and retrieval-augmented generation to match user requirements with relevant IT products.
+
+**Technologies:** RAG · Text Embeddings · Semantic Similarity Search · Streamlit
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
-![PyTorch](https://img.shields.io/badge/-PyTorch-black?style=flat-square&logo=pytorch)
-![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-black?style=flat-square&logo=huggingface)
-![OpenCV](https://img.shields.io/badge/-OpenCV-black?style=flat-square&logo=opencv)
-![LangChain](https://img.shields.io/badge/-LangChain-black?style=flat-square&logo=langchain)
-![CrewAI](https://img.shields.io/badge/-CrewAI-black?style=flat-square)
-![FastAPI](https://img.shields.io/badge/-FastAPI-black?style=flat-square&logo=fastapi)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
+**Programming & Deep Learning**
 
----
+![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python)
+![PyTorch](https://img.shields.io/badge/PyTorch-black?style=flat-square&logo=pytorch)
+![OpenCV](https://img.shields.io/badge/OpenCV-black?style=flat-square&logo=opencv)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-black?style=flat-square&logo=huggingface)
+![Transformers](https://img.shields.io/badge/Transformers-black?style=flat-square&logo=huggingface)
+![PEFT](https://img.shields.io/badge/PEFT-black?style=flat-square)
+![bitsandbytes](https://img.shields.io/badge/bitsandbytes-black?style=flat-square)
 
-## 🔥 GitHub Streak
+**Computer Vision, OCR & Document Intelligence**
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=khawlabel&theme=radical)
+![YOLO](https://img.shields.io/badge/YOLO-black?style=flat-square)
+![CVAT](https://img.shields.io/badge/CVAT-black?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR%20%2F%20HTR-black?style=flat-square)
+![Qwen](https://img.shields.io/badge/Qwen-black?style=flat-square)
 
----
+**LLMs, RAG & AI Agents**
 
-## 🤝 Connect with me
+![LangChain](https://img.shields.io/badge/LangChain-black?style=flat-square&logo=langchain)
+![LangGraph](https://img.shields.io/badge/LangGraph-black?style=flat-square)
+![CrewAI](https://img.shields.io/badge/CrewAI-black?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama)
+![MCP](https://img.shields.io/badge/MCP-black?style=flat-square)
+![Langfuse](https://img.shields.io/badge/Langfuse-black?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-black?style=flat-square)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khawla-belgacem-8aa47b363/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:k_belgacem@estin.dz)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-8813-2461)
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-black?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)
+![Linux](https://img.shields.io/badge/Linux-black?style=flat-square&logo=linux)
+![Jupyter](https://img.shields.io/badge/Jupyter-black?style=flat-square&logo=jupyter)
+
