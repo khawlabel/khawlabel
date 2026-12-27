@@ -1,11 +1,14 @@
-# Khawla Belgacem
+<div align="center">
 
-### AI Research Engineer · Applied AI · Vision-Language Models
+Khawla Belgacem
 
-**Building intelligent AI systems for Arabic historical manuscript recognition, document understanding, and multimodal applications.**
+AI Research Engineer · Applied AI · Vision-Language Models
 
-[Portfolio](YOUR_PORTFOLIO_URL) · [GitHub](https://github.com/khawlabel) · [LinkedIn](https://www.linkedin.com/in/khawla-belgacem-8aa47b363/) · [ORCID](https://orcid.org/0009-0003-8813-2461) · [Email](mailto:kbelgasem@cersit.dz)
+Building intelligent AI systems for Arabic historical manuscript recognition, document understanding, and multimodal applications.
 
+Portfolio · GitHub · LinkedIn · ORCID · Email
+
+</div>
 ---
 
 ## 👩‍💻 About Me
