@@ -113,8 +113,3 @@ A proof of concept exploring semantic search and retrieval-augmented generation 
 ![Linux](https://img.shields.io/badge/Linux-black?style=flat-square&logo=linux)
 ![Jupyter](https://img.shields.io/badge/Jupyter-black?style=flat-square&logo=jupyter)
 
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=khawlabel&theme=radical)
